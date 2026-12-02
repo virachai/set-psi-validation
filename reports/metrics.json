@@ -7,12 +7,12 @@
     "@type": "DefinedTerm",
     "name": "Regime Prediction Accuracy"
   },
-  "datePublished": "2026-12-01T21:27:00+07:00",
+  "datePublished": "2026-12-02T16:58:03+07:00",
   "variableMeasured": [
     {
       "@type": "PropertyValue",
       "name": "Overall Accuracy",
-      "value": 0.1538
+      "value": 0.15
     },
     {
       "@type": "PropertyValue",
@@ -26,7 +26,7 @@
     }
   ],
   "metrics": {
-    "overall_accuracy": 0.15384615384615385,
+    "overall_accuracy": 0.15,
     "rolling_7d": 0.14285714285714285,
     "rolling_30d": 0.13333333333333333,
     "hit_rates": {
@@ -40,7 +40,7 @@
     "precision": {
       "Bullish": 0.0,
       "Bearish": 0.0,
-      "Sideways": 0.29411764705882354,
+      "Sideways": 0.2777777777777778,
       "Risk-Off": 0.3333333333333333,
       "Crisis": 0.0,
       "Unclassified": null
@@ -48,12 +48,12 @@
     "f1": {
       "Bullish": 0.0,
       "Bearish": 0.0,
-      "Sideways": 0.3125,
+      "Sideways": 0.303030303030303,
       "Risk-Off": 0.15384615384615383,
       "Crisis": null,
       "Unclassified": null
     },
-    "total_count": 39
+    "total_count": 40
   },
   "confusion_matrix": {
     "Bullish": {
@@ -67,7 +67,7 @@
     "Bearish": {
       "Bullish": 0,
       "Bearish": 0,
-      "Sideways": 1,
+      "Sideways": 2,
       "Risk-Off": 0,
       "Crisis": 1,
       "Unclassified": 0
@@ -106,14 +106,6 @@
     }
   },
   "history": [
-    {
-      "date": "2026-10-20",
-      "file_id": "2026-10-20-092800-full_day",
-      "session": "full_day",
-      "predicted": "Sideways",
-      "actual": "Risk-Off",
-      "correct": false
-    },
     {
       "date": "2026-10-21",
       "file_id": "2026-10-21-092758-full_day",
@@ -344,6 +336,14 @@
       "session": "full_day",
       "predicted": "Bullish",
       "actual": "Sideways",
+      "correct": false
+    },
+    {
+      "date": "2026-12-02",
+      "file_id": "2026-12-02-092805-full_day",
+      "session": "full_day",
+      "predicted": "Sideways",
+      "actual": "Bearish",
       "correct": false
     }
   ]
