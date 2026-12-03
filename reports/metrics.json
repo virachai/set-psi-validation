@@ -7,17 +7,17 @@
     "@type": "DefinedTerm",
     "name": "Regime Prediction Accuracy"
   },
-  "datePublished": "2026-12-02T17:27:59+07:00",
+  "datePublished": "2026-12-03T16:58:01+07:00",
   "variableMeasured": [
     {
       "@type": "PropertyValue",
       "name": "Overall Accuracy",
-      "value": 0.15
+      "value": 0.1463
     },
     {
       "@type": "PropertyValue",
       "name": "Rolling 7D Accuracy",
-      "value": 0.1429
+      "value": 0.0
     },
     {
       "@type": "PropertyValue",
@@ -26,8 +26,8 @@
     }
   ],
   "metrics": {
-    "overall_accuracy": 0.15,
-    "rolling_7d": 0.14285714285714285,
+    "overall_accuracy": 0.14634146341463414,
+    "rolling_7d": 0.0,
     "rolling_30d": 0.13333333333333333,
     "hit_rates": {
       "Bullish": 0.0,
@@ -40,7 +40,7 @@
     "precision": {
       "Bullish": 0.0,
       "Bearish": 0.0,
-      "Sideways": 0.2777777777777778,
+      "Sideways": 0.2631578947368421,
       "Risk-Off": 0.3333333333333333,
       "Crisis": 0.0,
       "Unclassified": null
@@ -48,18 +48,18 @@
     "f1": {
       "Bullish": 0.0,
       "Bearish": 0.0,
-      "Sideways": 0.303030303030303,
+      "Sideways": 0.29411764705882354,
       "Risk-Off": 0.15384615384615383,
       "Crisis": null,
       "Unclassified": null
     },
-    "total_count": 40
+    "total_count": 41
   },
   "confusion_matrix": {
     "Bullish": {
       "Bullish": 0,
       "Bearish": 1,
-      "Sideways": 0,
+      "Sideways": 1,
       "Risk-Off": 0,
       "Crisis": 1,
       "Unclassified": 0
@@ -106,14 +106,6 @@
     }
   },
   "history": [
-    {
-      "date": "2026-10-21",
-      "file_id": "2026-10-21-092758-full_day",
-      "session": "full_day",
-      "predicted": "Bearish",
-      "actual": "Unclassified",
-      "correct": false
-    },
     {
       "date": "2026-10-22",
       "file_id": "2026-10-22-092758-full_day",
@@ -344,6 +336,14 @@
       "session": "full_day",
       "predicted": "Sideways",
       "actual": "Bearish",
+      "correct": false
+    },
+    {
+      "date": "2026-12-03",
+      "file_id": "2026-12-03-092758-full_day",
+      "session": "full_day",
+      "predicted": "Sideways",
+      "actual": "Bullish",
       "correct": false
     }
   ]

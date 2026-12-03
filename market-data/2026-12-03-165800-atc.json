@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Observation",
+  "name": "SET Market Outcome 2026-12-03",
+  "observationDate": "2026-12-03",
+  "observationPeriod": "2026-12-03T10:00:00+07:00/2026-12-03T16:30:00+07:00",
+  "measuredProperty": {
+    "@type": "DefinedTerm",
+    "name": "Actual Regime",
+    "inDefinedTermSet": "https://raw.githubusercontent.com/virachai/set-psi-validation/main/docs/010-regime-taxonomy-v01.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "QuantitativeValue",
+      "name": "ATO Price",
+      "value": 1466.199951171875,
+      "unitText": "SET Index Points"
+    },
+    {
+      "@type": "QuantitativeValue",
+      "name": "ATC Price",
+      "value": 1477.0699462890625,
+      "unitText": "SET Index Points"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Return %",
+      "value": 0.74
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Intraday Volatility",
+      "value": 0.0115
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Actual Regime",
+      "value": "Bullish"
+    }
+  ],
+  "date": "2026-12-03",
+  "atoPrice": 1466.199951171875,
+  "atcPrice": 1477.0699462890625,
+  "returnPct": 0.74,
+  "volatilityIndex": 0.0115,
+  "thresholdMeanUsed": 0.012013333333333332,
+  "actualRegime": "Bullish",
+  "status": "complete"
+}
