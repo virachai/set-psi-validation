@@ -7,12 +7,12 @@
     "@type": "DefinedTerm",
     "name": "Regime Prediction Accuracy"
   },
-  "datePublished": "2026-12-08T17:28:00+07:00",
+  "datePublished": "2026-12-09T16:50:12+07:00",
   "variableMeasured": [
     {
       "@type": "PropertyValue",
       "name": "Overall Accuracy",
-      "value": 0.1628
+      "value": 0.1591
     },
     {
       "@type": "PropertyValue",
@@ -26,13 +26,13 @@
     }
   ],
   "metrics": {
-    "overall_accuracy": 0.16279069767441862,
+    "overall_accuracy": 0.1590909090909091,
     "rolling_7d": 0.14285714285714285,
     "rolling_30d": 0.16666666666666666,
     "hit_rates": {
       "Bullish": 0.0,
       "Bearish": 0.0,
-      "Sideways": 0.375,
+      "Sideways": 0.35294117647058826,
       "Risk-Off": 0.1,
       "Crisis": null,
       "Unclassified": 0.0
@@ -48,12 +48,12 @@
     "f1": {
       "Bullish": 0.0,
       "Bearish": 0.0,
-      "Sideways": 0.3243243243243243,
+      "Sideways": 0.31578947368421056,
       "Risk-Off": 0.15384615384615383,
       "Crisis": null,
       "Unclassified": null
     },
-    "total_count": 43
+    "total_count": 44
   },
   "confusion_matrix": {
     "Bullish": {
@@ -73,7 +73,7 @@
       "Unclassified": 0
     },
     "Sideways": {
-      "Bullish": 3,
+      "Bullish": 4,
       "Bearish": 4,
       "Sideways": 6,
       "Risk-Off": 2,
@@ -106,14 +106,6 @@
     }
   },
   "history": [
-    {
-      "date": "2026-10-27",
-      "file_id": "2026-10-27-092758-full_day",
-      "session": "full_day",
-      "predicted": "Sideways",
-      "actual": "Bearish",
-      "correct": false
-    },
     {
       "date": "2026-10-28",
       "file_id": "2026-10-28-092758-full_day",
@@ -344,6 +336,14 @@
       "session": "full_day",
       "predicted": "Sideways",
       "actual": "Bullish",
+      "correct": false
+    },
+    {
+      "date": "2026-12-09",
+      "file_id": "2026-12-09-092757-full_day",
+      "session": "full_day",
+      "predicted": "Bullish",
+      "actual": "Sideways",
       "correct": false
     }
   ]
