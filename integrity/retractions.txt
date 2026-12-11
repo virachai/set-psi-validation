@@ -1,0 +1,8 @@
+# Evidence retractions (RFC 022, docs/02_rfc/022-rfc-evidence-integrity-gate-v01.md)
+#
+# The evidence gate fails when a committed predictions/*.json or market-data/*.json
+# is modified or deleted. To delete a wrong artifact, delete the file and add its
+# repo-relative path below IN THE SAME COMMIT, with the reason in the commit message.
+# Never remove lines from this file. Never edit an evidence file; delete it instead.
+#
+# One path per line. Blank lines and text after '#' are ignored.
