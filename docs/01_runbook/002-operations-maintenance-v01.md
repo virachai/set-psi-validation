@@ -18,6 +18,7 @@ The system operates autonomously. Your role is primarily observational.
 2. **Data Integrity**:
    - Check `predictions/`, `market-data/`, and `validation/` folders for new JSON files dated for the current trading day.
    - Files are timestamped `YYYY-MM-DD-HHMMSS.json`.
+   - Committed files in `predictions/` and `market-data/` are never edited or deleted. The `Evidence integrity gate` step (intraday job) and the `Evidence Integrity Gate` workflow (push and pull request) enforce this. Deletions need a line in `integrity/retractions.txt` (RFC 022). `validation/` is not covered: it is rewritten on each run.
 3. **Metrics Aggregation**:
    - Verify `reports/metrics.json` is updated with the latest validation results.
 

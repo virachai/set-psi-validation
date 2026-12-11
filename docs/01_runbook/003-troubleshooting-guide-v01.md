@@ -47,8 +47,16 @@ When the pipeline fails, follow these steps:
 
 If data was partially captured or corrupted:
 
-1. Delete the affected JSON file in `market-data/` or `predictions/`.
+1. Delete the affected JSON file in `market-data/` or `predictions/`, and add its repo-relative path to `integrity/retractions.txt`, in the same commit, with the reason in the commit message (RFC 022). Deleting without the retraction entry fails the evidence gate. Never edit a committed evidence file.
 2. Trigger the workflow manually via **Actions** tab with the appropriate `step` input.
+
+### Scenario A2: Evidence gate failure (`Evidence integrity gate`)
+
+The gate fails when a commit modifies or deletes a committed `predictions/*.json` or `market-data/*.json` file. The log lists each file as `MODIFIED <path>` or `DELETED <path>`.
+
+1. If the change was accidental, revert it. The intraday job stops before commit, so no data is pushed.
+2. If the deletion is intended, follow Scenario A (retraction list). Do not bypass the gate.
+3. A failed intraday run drops that run's new captures. The next scheduled run captures again if it is still inside its window.
 
 ### Scenario B: Data Enrichment Failure
 
