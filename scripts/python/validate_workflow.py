@@ -42,6 +42,15 @@ def validate() -> None:
             message = f"Workflow step '{step}' is missing expected command '{command}'"
             raise SystemExit(message)
 
+    # RFC 022: the evidence gate must run after enrichment (the last step that
+    # rewrites files) and before the commit, or a rewrite of committed evidence
+    # would be pushed unchecked.
+    ordered = ["jsonld_enricher.py", "evidence_gate.py worktree", "git commit"]
+    positions = [text.find(marker) for marker in ordered]
+    if -1 in positions or positions != sorted(positions):
+        message = f"Workflow must run these in order: {' -> '.join(ordered)}"
+        raise SystemExit(message)
+
     required_boundaries = [
         'H_ICT" -ge 5 && "$H_ICT" -lt 10',
         'H_ICT" -eq 16 && "$M_ICT" -ge 45',

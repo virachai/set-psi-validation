@@ -101,6 +101,12 @@ jobs:
           echo 'Adding schema.org @context/@type to data artifacts...'
           uv run scripts/python/jsonld_enricher.py
 
+      - name: Evidence integrity gate (RFC 022)
+        if: success() && steps.step-decider.outputs.step != 'none'
+        run: |
+          echo 'Checking that no committed evidence file was modified or deleted...'
+          uv run scripts/python/evidence_gate.py worktree
+
       - name: Pre-commit Data Validation
         if: success() && steps.step-decider.outputs.step != 'none'
         run: |
@@ -112,7 +118,7 @@ jobs:
         run: |
           git config --local user.email 'github-actions[bot]@users.noreply.github.com'
           git config --local user.name 'github-actions[bot]'
-          find market-data predictions reports validation -maxdepth 1 -name '*.json' -exec git add {} + 2>/dev/null || true
+          find market-data predictions reports validation -maxdepth 1 -name '*.json' -exec git add {} +
           git add catalog.json docs/010-regime-taxonomy-v01.json || true
           git diff --staged --quiet || git commit -m "Automated market data update: $(date +'%Y-%m-%d') (${{ github.event_name }})"
           git push
