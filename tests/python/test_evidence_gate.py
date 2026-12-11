@@ -157,6 +157,18 @@ class TestRange:
         assert main(["range", "deadbeef" * 5, "HEAD"]) == EXIT_GIT_ERROR
         assert "[ERROR]" in capsys.readouterr().out
 
+    def test_diverged_base_with_new_evidence_passes(self, repo):
+        default_branch = git(repo, "rev-parse", "--abbrev-ref", "HEAD")
+        git(repo, "checkout", "-q", "-b", "feature")
+        (repo / "README.md").write_text("docs update\n", encoding="utf-8")
+        head = commit_all(repo, "feature commit")
+
+        git(repo, "checkout", "-q", default_branch)
+        (repo / "market-data" / "2026-10-06-165800-atc.json").write_text("{}\n", encoding="utf-8")
+        base = commit_all(repo, "base advanced with new evidence")
+
+        assert main(["range", base, head]) == EXIT_OK
+
 
 # --- pure helpers ---
 

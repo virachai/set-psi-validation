@@ -50,13 +50,22 @@ def is_protected(path: str) -> bool:
 def changed_protected(root: Path, base: str, head: str | None) -> list[tuple[str, str]]:
     """List (status, path) for protected files modified, deleted or retyped since ``base``.
 
-    ``head=None`` compares against the working tree. ``--no-renames`` makes a
-    rename show as a deletion of the old path instead of an ``R`` row.
+    ``head=None`` compares against the working tree. When ``head`` is given, uses
+    the three-dot range ``base...head`` (from their merge-base to ``head``) so
+    commits landed on ``base`` after a PR branched off do not appear as deletions.
+    ``--no-renames`` makes a rename show as a deletion of the old path instead of
+    an ``R`` row.
     """
-    args = ["diff", "--no-renames", "--name-status", "--diff-filter=MDT", base]
-    if head is not None:
-        args.append(head)
-    args += ["--", *PROTECTED_DIRS]
+    rev = base if head is None else f"{base}...{head}"
+    args = [
+        "diff",
+        "--no-renames",
+        "--name-status",
+        "--diff-filter=MDT",
+        rev,
+        "--",
+        *PROTECTED_DIRS,
+    ]
     rows: list[tuple[str, str]] = []
     for line in _git(root, *args).splitlines():
         status, _, path = line.partition("\t")
