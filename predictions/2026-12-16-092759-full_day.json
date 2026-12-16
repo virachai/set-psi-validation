@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Observation",
+  "name": "PSI Prediction 2026-12-16",
+  "observationDate": "2026-12-16T02:27:59.814Z",
+  "measuredProperty": {
+    "@type": "DefinedTerm",
+    "name": "Predicted Regime",
+    "inDefinedTermSet": "https://raw.githubusercontent.com/virachai/set-psi-validation/main/docs/010-regime-taxonomy-v01.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "PSI Score",
+      "value": 0.45,
+      "minValue": 0,
+      "maxValue": 1
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Predicted Regime",
+      "value": "RISK_OFF"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "VIX Level",
+      "value": 25.4
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Avg Equity Change",
+      "value": 0.3705
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "DXY Change",
+      "value": 0.3886
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "USD/THB Change",
+      "value": 0.398
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "^GSPC As Of",
+      "value": "2026-12-15"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "^N225 As Of",
+      "value": "2026-12-14"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "^HSI As Of",
+      "value": "2026-12-14"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "DXY As Of",
+      "value": "2026-12-14"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "USD/THB As Of",
+      "value": "2026-12-15"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "^VIX As Of",
+      "value": "2026-12-15"
+    }
+  ],
+  "timestamp": "2026-12-16T02:27:59.814Z",
+  "date": "2026-12-16",
+  "predictedRegime": "Risk-Off",
+  "psiScore": 0.45,
+  "modelId": "PSI Engine v1 (Lambda)",
+  "session": "full_day"
+}
