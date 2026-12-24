@@ -7,12 +7,12 @@
     "@type": "DefinedTerm",
     "name": "Regime Prediction Accuracy"
   },
-  "datePublished": "2026-12-23T23:36:42+07:00",
+  "datePublished": "2026-12-24T16:58:02+07:00",
   "variableMeasured": [
     {
       "@type": "PropertyValue",
       "name": "Overall Accuracy",
-      "value": 0.1731
+      "value": 0.1698
     },
     {
       "@type": "PropertyValue",
@@ -26,7 +26,7 @@
     }
   ],
   "metrics": {
-    "overall_accuracy": 0.17307692307692307,
+    "overall_accuracy": 0.16981132075471697,
     "rolling_7d": 0.2857142857142857,
     "rolling_30d": 0.16666666666666666,
     "hit_rates": {
@@ -40,7 +40,7 @@
     "precision": {
       "Bullish": 0.0,
       "Bearish": 0.0,
-      "Sideways": 0.32,
+      "Sideways": 0.3076923076923077,
       "Risk-Off": 0.3333333333333333,
       "Crisis": 0.0,
       "Unclassified": null
@@ -48,18 +48,18 @@
     "f1": {
       "Bullish": 0.0,
       "Bearish": 0.0,
-      "Sideways": 0.3404255319148936,
+      "Sideways": 0.33333333333333337,
       "Risk-Off": 0.15384615384615383,
       "Crisis": null,
       "Unclassified": null
     },
-    "total_count": 52
+    "total_count": 53
   },
   "confusion_matrix": {
     "Bullish": {
       "Bullish": 0,
       "Bearish": 1,
-      "Sideways": 3,
+      "Sideways": 4,
       "Risk-Off": 0,
       "Crisis": 1,
       "Unclassified": 0
@@ -106,14 +106,6 @@
     }
   },
   "history": [
-    {
-      "date": "2026-11-09",
-      "file_id": "2026-11-09-092758-full_day",
-      "session": "full_day",
-      "predicted": "Crisis",
-      "actual": "Bearish",
-      "correct": false
-    },
     {
       "date": "2026-11-10",
       "file_id": "2026-11-10-092800-full_day",
@@ -344,6 +336,14 @@
       "session": "full_day",
       "predicted": "Bullish",
       "actual": "Sideways",
+      "correct": false
+    },
+    {
+      "date": "2026-12-24",
+      "file_id": "2026-12-24-092803-full_day",
+      "session": "full_day",
+      "predicted": "Sideways",
+      "actual": "Bullish",
       "correct": false
     }
   ]
